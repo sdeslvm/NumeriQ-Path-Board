@@ -1,0 +1,594 @@
+[
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_btn_continue.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/btn_continue.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/mipmap-mdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_btn_sfx_off.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/btn_sfx_off.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_creature_1024.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/creature_1024.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_creature_8.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/creature_8.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_icon_menu.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/icon_menu.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_btn_menu_game.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/btn_menu_game.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_btn_play.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/btn_play.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_achievement_tier2_locked.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/achievement_tier2_locked.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_icon_title.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/icon_title.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_achievement_tier4_unlocked.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/achievement_tier4_unlocked.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_icon_achievements.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/icon_achievements.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_board_background.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/board_background.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_board_background.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/board_background.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_achievement_tier4_unlocked.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/achievement_tier4_unlocked.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_achievement_block_tier2_unlocked.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/achievement_block_tier2_unlocked.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_achievement_tier3_unlocked.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/achievement_tier3_unlocked.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_achievement_block_tier1_unlocked.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/achievement_block_tier1_unlocked.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_achievement_block_tier2_unlocked.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/achievement_block_tier2_unlocked.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_icon_settings.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/icon_settings.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_creature_8.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/creature_8.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_creature_16.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/creature_16.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_btn_music.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/btn_music.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_achievement_tier4_locked.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/achievement_tier4_locked.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/raw_sound_gameover.ogg.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/raw/sound_gameover.ogg"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_btn_music_on.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/btn_music_on.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_creature_2.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/creature_2.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_btn_sfx.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/btn_sfx.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_btn_settings.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/btn_settings.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_btn_music_on.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/btn_music_on.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_achievement_block_tier1_unlocked.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/achievement_block_tier1_unlocked.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.game2048.app-main-47:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_icon_gameove.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/icon_gameove.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_bar_background.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/bar_background.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_btn_menu.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/btn_menu.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_icon_replay.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/icon_replay.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_achievement_block_tier3_locked.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/achievement_block_tier3_locked.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_btn_sfx_on.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/btn_sfx_on.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_btn_sfx_off.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/btn_sfx_off.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_btn_restart.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/btn_restart.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_achievement_tier2_locked.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/achievement_tier2_locked.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.game2048.app-main-47:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_creature_1024.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/creature_1024.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_btn_back_large.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/btn_back_large.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.game2048.app-main-47:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_icon_victory.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/icon_victory.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_creature_2.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/creature_2.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_achievement_block_tier1_locked.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/achievement_block_tier1_locked.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_achievement_block_tier3_locked.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/achievement_block_tier3_locked.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_bg_game.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/bg_game.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_creature_128.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/creature_128.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_icon_menu.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/icon_menu.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_achievement_tier1_locked.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/achievement_tier1_locked.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_creature_32.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/creature_32.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.game2048.app-main-47:/mipmap-mdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_btn_sfx_on.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/btn_sfx_on.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_achievement_tier3_unlocked.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/achievement_tier3_unlocked.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_btn_continue.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/btn_continue.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_icon_gameover.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/icon_gameover.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_achievement_tier1_unlocked.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/achievement_tier1_unlocked.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_bg_settings.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/bg_settings.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_bg_settings.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/bg_settings.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.game2048.app-main-47:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_btn_menu.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/btn_menu.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/mipmap-xhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/raw_sound_win.ogg.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/raw/sound_win.ogg"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_btn_restart.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/btn_restart.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/raw_sound_merge.ogg.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/raw/sound_merge.ogg"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_btn_music_off.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/btn_music_off.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/mipmap-hdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_btn_achievements.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/btn_achievements.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_achievement_block_tier4_locked.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/achievement_block_tier4_locked.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_creature_256.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/creature_256.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/raw_untitled.mp3.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/raw/untitled.mp3"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_icon_replay.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/icon_replay.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_ic_launcher_background.xml.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_creature_4.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/creature_4.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_creature_512.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/creature_512.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.game2048.app-main-47:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_creature_2048.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/creature_2048.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_icon_achievements.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/icon_achievements.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_btn_music.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/btn_music.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_achievement_tier2_unlocked.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/achievement_tier2_unlocked.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_achievement_tier3_locked.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/achievement_tier3_locked.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_creature_4.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/creature_4.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_btn_sfx.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/btn_sfx.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_bg_game.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/bg_game.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_creature_256.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/creature_256.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.example.game2048.app-main-47:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_achievement_block_tier3_unlocked.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/achievement_block_tier3_unlocked.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_achievement_block_tier4_unlocked.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/achievement_block_tier4_unlocked.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_icon_settings.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/icon_settings.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_achievement_block_tier2_locked.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/achievement_block_tier2_locked.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_achievement_block_tier4_unlocked.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/achievement_block_tier4_unlocked.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_achievement_tier4_locked.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/achievement_tier4_locked.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_achievement_block_tier3_unlocked.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/achievement_block_tier3_unlocked.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_achievement_tier2_unlocked.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/achievement_tier2_unlocked.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_icon_victory.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/icon_victory.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_creature_64.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/creature_64.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_btn_settings.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/btn_settings.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/mipmap-xxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.game2048.app-main-47:/mipmap-hdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_cell_background.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/cell_background.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_creature_32.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/creature_32.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_creature_64.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/creature_64.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_bg_achievements.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/bg_achievements.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/mipmap-xxxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_btn_achievements.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/btn_achievements.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_achievement_tier1_locked.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/achievement_tier1_locked.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_creature_16.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/creature_16.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_bg_achievements.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/bg_achievements.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_btn_play.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/btn_play.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_bg_menu.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/bg_menu.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.game2048.app-main-47:/mipmap-xxxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.game2048.app-main-47:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_icon_play.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/icon_play.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_btn_back.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/btn_back.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_creature_2048.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/creature_2048.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_achievement_block_tier4_locked.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/achievement_block_tier4_locked.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/raw_sound_slide.ogg.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/raw/sound_slide.ogg"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.game2048.app-main-47:/mipmap-xxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_icon_title.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/icon_title.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_creature_128.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/creature_128.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_achievement_block_tier1_locked.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/achievement_block_tier1_locked.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_btn_menu_game.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/btn_menu_game.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_achievement_block_tier2_locked.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/achievement_block_tier2_locked.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_btn_back.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/btn_back.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_btn_music_off.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/btn_music_off.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_btn_back_large.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/btn_back_large.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_creature_512.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/creature_512.png"
+    },
+    {
+        "merged": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-merged_res-46:/drawable_achievement_tier3_locked.png.flat",
+        "source": "/Users/a1/.gradle/daemon/8.4/com.example.game2048.app-main-47:/drawable/achievement_tier3_locked.png"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.example.game2048.app-main-47:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.game2048.app-main-47:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.game2048.app-main-47:/mipmap-xhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.example.game2048.app-main-47:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.game2048.app-merged_res-46:/drawable_icon_play.png.flat",
+        "source": "com.example.game2048.app-main-47:/drawable/icon_play.png"
+    }
+]
